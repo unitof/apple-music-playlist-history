@@ -401,16 +401,6 @@
       "visible": true
     },
     {
-      "distinguished_kind": 4,
-      "file": "playlists/6344461666315765654.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "6344461666315765654",
-      "visible": true
-    },
-    {
       "distinguished_kind": 0,
       "file": "playlists/6382718154989747220.tsv",
       "item_count": 22,
@@ -518,6 +508,16 @@
       "name": "MusicHarbor (Sneak Peek)",
       "parent_id": null,
       "persistent_id": "7979576447637425095",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 4,
+      "file": "playlists/8075775308513106729.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "8075775308513106729",
       "visible": true
     },
     {
