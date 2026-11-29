@@ -511,16 +511,6 @@
       "visible": true
     },
     {
-      "distinguished_kind": 4,
-      "file": "playlists/8075775308513106729.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "8075775308513106729",
-      "visible": true
-    },
-    {
       "distinguished_kind": 0,
       "file": "playlists/8152427727019339637.tsv",
       "item_count": 1,
@@ -558,6 +548,16 @@
       "name": "Songs Containing Music Criticism",
       "parent_id": null,
       "persistent_id": "8546437081621003963",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 4,
+      "file": "playlists/8555570768544426862.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "8555570768544426862",
       "visible": true
     },
     {
