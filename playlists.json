@@ -361,6 +361,16 @@
       "visible": true
     },
     {
+      "distinguished_kind": 4,
+      "file": "playlists/5789695719294968327.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "5789695719294968327",
+      "visible": true
+    },
+    {
       "distinguished_kind": 0,
       "file": "playlists/5861353499805780182.tsv",
       "item_count": 1,
@@ -838,16 +848,6 @@
       "name": "Project Nog B Sides",
       "parent_id": null,
       "persistent_id": "14272039357277563990",
-      "visible": true
-    },
-    {
-      "distinguished_kind": 4,
-      "file": "playlists/14304916918995402000.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "14304916918995402000",
       "visible": true
     },
     {
