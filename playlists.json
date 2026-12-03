@@ -191,6 +191,16 @@
       "visible": true
     },
     {
+      "distinguished_kind": 4,
+      "file": "playlists/3018568931733434858.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "3018568931733434858",
+      "visible": true
+    },
+    {
       "distinguished_kind": 0,
       "file": "playlists/3025069698610944255.tsv",
       "item_count": 37,
@@ -358,16 +368,6 @@
       "name": "All Lang Synes",
       "parent_id": "8815553689276161216",
       "persistent_id": "5564847232999939462",
-      "visible": true
-    },
-    {
-      "distinguished_kind": 4,
-      "file": "playlists/5789695719294968327.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "5789695719294968327",
       "visible": true
     },
     {
