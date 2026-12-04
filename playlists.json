@@ -71,6 +71,16 @@
       "visible": true
     },
     {
+      "distinguished_kind": 4,
+      "file": "playlists/966058744470743146.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "966058744470743146",
+      "visible": true
+    },
+    {
       "distinguished_kind": 0,
       "file": "playlists/1138888138643646962.tsv",
       "item_count": 23,
@@ -188,16 +198,6 @@
       "name": "Songs Not on Spotify",
       "parent_id": null,
       "persistent_id": "3014025753277854819",
-      "visible": true
-    },
-    {
-      "distinguished_kind": 4,
-      "file": "playlists/3018568931733434858.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "3018568931733434858",
       "visible": true
     },
     {
