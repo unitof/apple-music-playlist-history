@@ -521,16 +521,6 @@
       "visible": true
     },
     {
-      "distinguished_kind": 4,
-      "file": "playlists/8240904407273914352.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "8240904407273914352",
-      "visible": true
-    },
-    {
       "distinguished_kind": 0,
       "file": "playlists/8478955924063698253.tsv",
       "item_count": 0,
@@ -758,6 +748,16 @@
       "name": "Music Videos",
       "parent_id": null,
       "persistent_id": "12799788792252441866",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 4,
+      "file": "playlists/13127138135202232931.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "13127138135202232931",
       "visible": true
     },
     {
