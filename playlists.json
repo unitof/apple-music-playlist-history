@@ -281,6 +281,16 @@
       "visible": true
     },
     {
+      "distinguished_kind": 4,
+      "file": "playlists/4134152710803035487.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "4134152710803035487",
+      "visible": true
+    },
+    {
       "distinguished_kind": 0,
       "file": "playlists/4239658402370962744.tsv",
       "item_count": 10,
@@ -918,16 +928,6 @@
       "name": "Music",
       "parent_id": null,
       "persistent_id": "16499160109959999099",
-      "visible": true
-    },
-    {
-      "distinguished_kind": 4,
-      "file": "playlists/16594259726546230485.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "16594259726546230485",
       "visible": true
     },
     {
