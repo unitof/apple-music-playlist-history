@@ -281,16 +281,6 @@
       "visible": true
     },
     {
-      "distinguished_kind": 4,
-      "file": "playlists/4134152710803035487.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "4134152710803035487",
-      "visible": true
-    },
-    {
       "distinguished_kind": 0,
       "file": "playlists/4239658402370962744.tsv",
       "item_count": 10,
@@ -858,6 +848,16 @@
       "name": "2012 Christian Festival Playlist",
       "parent_id": "9975326962059733941",
       "persistent_id": "14372783348950510180",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 4,
+      "file": "playlists/14513189701004038550.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "14513189701004038550",
       "visible": true
     },
     {
