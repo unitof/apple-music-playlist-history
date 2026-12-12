@@ -3,7 +3,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/5.tsv",
-      "item_count": 13174,
+      "item_count": 13230,
       "kind": 0,
       "name": "Library",
       "parent_id": null,
@@ -203,7 +203,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/3265032995414364651.tsv",
-      "item_count": 51,
+      "item_count": 52,
       "kind": 0,
       "name": "Intermission Mood",
       "parent_id": null,
@@ -323,7 +323,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/4901732982044542021.tsv",
-      "item_count": 44,
+      "item_count": 40,
       "kind": 0,
       "name": "Carols Covered ",
       "parent_id": "8815553689276161216",
@@ -443,7 +443,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/6861875613641455122.tsv",
-      "item_count": 193,
+      "item_count": 250,
       "kind": 0,
       "name": "EVG Loves Key Food",
       "parent_id": null,
@@ -453,7 +453,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/6991208244640880031.tsv",
-      "item_count": 25,
+      "item_count": 26,
       "kind": 0,
       "name": "French baddies",
       "parent_id": null,
@@ -488,6 +488,16 @@
       "name": "Rainy Day",
       "parent_id": null,
       "persistent_id": "7405768466956044651",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 4,
+      "file": "playlists/7547607790613608514.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "7547607790613608514",
       "visible": true
     },
     {
@@ -553,7 +563,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/8815553689276161216.tsv",
-      "item_count": 193,
+      "item_count": 189,
       "kind": 3,
       "name": "Seasonal",
       "parent_id": null,
@@ -573,7 +583,7 @@
     {
       "distinguished_kind": 52,
       "file": "Favorite Songs.tsv",
-      "item_count": 495,
+      "item_count": 496,
       "kind": 1,
       "name": "Favorite Songs",
       "parent_id": null,
@@ -618,6 +628,16 @@
       "name": "Aza\u2019s Resignation",
       "parent_id": null,
       "persistent_id": "10583203850046659214",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 0,
+      "file": "playlists/10895309777677743181.tsv",
+      "item_count": 6,
+      "kind": 0,
+      "name": "Christmas transitions",
+      "parent_id": null,
+      "persistent_id": "10895309777677743181",
       "visible": true
     },
     {
@@ -752,6 +772,16 @@
     },
     {
       "distinguished_kind": 0,
+      "file": "playlists/13015953991576657982.tsv",
+      "item_count": 167,
+      "kind": 0,
+      "name": "Caroline\u2019s Christmas",
+      "parent_id": null,
+      "persistent_id": "13015953991576657982",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 0,
       "file": "playlists/13241793001254158464.tsv",
       "item_count": 4,
       "kind": 0,
@@ -783,7 +813,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/13880802800984034836.tsv",
-      "item_count": 1317,
+      "item_count": 1327,
       "kind": 0,
       "name": "My Shazam Tracks",
       "parent_id": null,
@@ -861,16 +891,6 @@
       "visible": true
     },
     {
-      "distinguished_kind": 4,
-      "file": "playlists/15099116869174248387.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "15099116869174248387",
-      "visible": true
-    },
-    {
       "distinguished_kind": 0,
       "file": "playlists/15211069163429265385.tsv",
       "item_count": 6,
@@ -923,7 +943,7 @@
     {
       "distinguished_kind": 3,
       "file": "playlists/16499160109959999099.tsv",
-      "item_count": 13173,
+      "item_count": 13229,
       "kind": 1,
       "name": "Music",
       "parent_id": null,
@@ -973,7 +993,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/16951962789462338214.tsv",
-      "item_count": 31,
+      "item_count": 33,
       "kind": 0,
       "name": "Reminds Sam of Her",
       "parent_id": null,
