@@ -3,7 +3,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/5.tsv",
-      "item_count": 13257,
+      "item_count": 13261,
       "kind": 0,
       "name": "Library",
       "parent_id": null,
@@ -318,16 +318,6 @@
       "name": "MusicHarbor (Sneak Peek)",
       "parent_id": null,
       "persistent_id": "4550240166957289156",
-      "visible": true
-    },
-    {
-      "distinguished_kind": 4,
-      "file": "playlists/4734166956328173313.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "4734166956328173313",
       "visible": true
     },
     {
@@ -961,9 +951,19 @@
       "visible": true
     },
     {
+      "distinguished_kind": 4,
+      "file": "playlists/16132195960706072831.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "16132195960706072831",
+      "visible": true
+    },
+    {
       "distinguished_kind": 3,
       "file": "playlists/16499160109959999099.tsv",
-      "item_count": 13256,
+      "item_count": 13260,
       "kind": 1,
       "name": "Music",
       "parent_id": null,
