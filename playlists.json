@@ -571,6 +571,16 @@
       "visible": true
     },
     {
+      "distinguished_kind": 4,
+      "file": "playlists/9514256719052035557.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "9514256719052035557",
+      "visible": true
+    },
+    {
       "distinguished_kind": 52,
       "file": "Favorite Songs.tsv",
       "item_count": 497,
@@ -1048,16 +1058,6 @@
       "name": "Sunrise Sets",
       "parent_id": null,
       "persistent_id": "17892754522933311244",
-      "visible": true
-    },
-    {
-      "distinguished_kind": 4,
-      "file": "playlists/18013507131548903578.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "18013507131548903578",
       "visible": true
     },
     {
