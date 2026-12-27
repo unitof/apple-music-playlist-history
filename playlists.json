@@ -3,7 +3,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/5.tsv",
-      "item_count": 13261,
+      "item_count": 13262,
       "kind": 0,
       "name": "Library",
       "parent_id": null,
@@ -63,7 +63,7 @@
     {
       "distinguished_kind": 0,
       "file": "Noggy.tsv",
-      "item_count": 679,
+      "item_count": 680,
       "kind": 0,
       "name": "Noggy",
       "parent_id": null,
@@ -561,16 +561,6 @@
       "visible": true
     },
     {
-      "distinguished_kind": 4,
-      "file": "playlists/8968058198559734508.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "8968058198559734508",
-      "visible": true
-    },
-    {
       "distinguished_kind": 0,
       "file": "playlists/9134386187251453071.tsv",
       "item_count": 439,
@@ -613,7 +603,7 @@
     {
       "distinguished_kind": 0,
       "file": "playlists/10368035615842546502.tsv",
-      "item_count": 104,
+      "item_count": 106,
       "kind": 0,
       "name": "Hymns",
       "parent_id": null,
@@ -911,6 +901,16 @@
       "visible": true
     },
     {
+      "distinguished_kind": 4,
+      "file": "playlists/15158303905338245139.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "15158303905338245139",
+      "visible": true
+    },
+    {
       "distinguished_kind": 0,
       "file": "playlists/15211069163429265385.tsv",
       "item_count": 6,
@@ -963,7 +963,7 @@
     {
       "distinguished_kind": 3,
       "file": "playlists/16499160109959999099.tsv",
-      "item_count": 13260,
+      "item_count": 13261,
       "kind": 1,
       "name": "Music",
       "parent_id": null,
