@@ -901,16 +901,6 @@
       "visible": true
     },
     {
-      "distinguished_kind": 4,
-      "file": "playlists/15158303905338245139.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "15158303905338245139",
-      "visible": true
-    },
-    {
       "distinguished_kind": 0,
       "file": "playlists/15211069163429265385.tsv",
       "item_count": 6,
@@ -948,6 +938,16 @@
       "name": "Too Much Nog",
       "parent_id": null,
       "persistent_id": "15667017299561487740",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 4,
+      "file": "playlists/15909314270168640226.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "15909314270168640226",
       "visible": true
     },
     {
