@@ -281,16 +281,6 @@
       "visible": true
     },
     {
-      "distinguished_kind": 4,
-      "file": "playlists/4186629524712620592.tsv",
-      "item_count": 0,
-      "kind": 1,
-      "name": "Audiobooks",
-      "parent_id": null,
-      "persistent_id": "4186629524712620592",
-      "visible": true
-    },
-    {
       "distinguished_kind": 0,
       "file": "playlists/4239658402370962744.tsv",
       "item_count": 10,
@@ -578,6 +568,16 @@
       "name": "Vulfpeck Extended Discography",
       "parent_id": null,
       "persistent_id": "9134386187251453071",
+      "visible": true
+    },
+    {
+      "distinguished_kind": 4,
+      "file": "playlists/9212277824110018208.tsv",
+      "item_count": 0,
+      "kind": 1,
+      "name": "Audiobooks",
+      "parent_id": null,
+      "persistent_id": "9212277824110018208",
       "visible": true
     },
     {
